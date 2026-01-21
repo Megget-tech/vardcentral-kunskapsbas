@@ -1,0 +1,1693 @@
+{
+  "room_types": {
+    "huvudentre": {
+      "id": "huvudentre",
+      "namn": "Huvudentré",
+      "kategori": "Entré och välkomst",
+      "area_min": null,
+      "area_typical": null,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [
+        "patient_oplanerad",
+        "patient_planerad"
+      ],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Sittplats och väderskydd",
+        "Minska risk för smitta genom ringklocka/porttelefon",
+        "Välkomnande, lugn, tydlig och lätt att orientera sig i"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.2"
+      ]
+    },
+    "infektionsentre": {
+      "id": "infektionsentre",
+      "namn": "Infektionsentré",
+      "kategori": "Entré och välkomst",
+      "area_min": null,
+      "area_typical": null,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": true,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "mottagningsrum_infektion"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [
+        "patient_infektion"
+      ],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Väderskyddad",
+        "Ska ge direkt tillgång till mottagningsrum infektion",
+        "Separerat flöde från övriga lokaler"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 5.1"
+      ]
+    },
+    "ambulansentre": {
+      "id": "ambulansentre",
+      "namn": "Ambulansentré",
+      "kategori": "Entré och välkomst",
+      "area_min": null,
+      "area_typical": null,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": true,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "mottagningsrum_akut"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [
+        "ambulans"
+      ],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Väderskyddad",
+        "I anslutning till mottagningsrum akut"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "vantrum": {
+      "id": "vantrum",
+      "namn": "Väntrum",
+      "kategori": "Entré och välkomst",
+      "area_min": null,
+      "area_typical": null,
+      "area_max": null,
+      "area_kommentar": "Dimensioneras efter patientflöde och vaccinationer",
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "reception"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Avstånd till medpatienter enligt vårdhygienrekommendationer",
+        "Separera drop-in från övriga väntande",
+        "Plats för att sitta för sig själv",
+        "Plats för barns väntan",
+        "Välkomnande, lugnt, tydligt"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.2"
+      ]
+    },
+    "kapprum": {
+      "id": "kapprum",
+      "namn": "Kapprum",
+      "kategori": "Entré och välkomst",
+      "area_min": null,
+      "area_typical": null,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "vantrum",
+        "wc_patient"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Kan användas som förrum till WC och RWC väntrum"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "halsorum": {
+      "id": "halsorum",
+      "namn": "Hälsorum / Egenkontrollrum",
+      "kategori": "Entré och välkomst",
+      "area_min": null,
+      "area_typical": 4.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "vantrum",
+        "huvudentre"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Placeras i anslutning till huvudentré eller väntrum",
+        "Patient kan själv mäta och rapportera hälsovärden"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 5.2"
+      ]
+    },
+    "reception": {
+      "id": "reception",
+      "namn": "Reception",
+      "kategori": "Reception",
+      "area_min": null,
+      "area_typical": 8.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "backoffice",
+        "vantrum"
+      ],
+      "adjacency_should": [
+        "huvudentre"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Möjliggör bemötande mellan personal, stående, sittande och barn",
+        "God uppsikt mot entré och väntrum",
+        "Direkt anslutning till backoffice för reträtt",
+        "Omsorg avseende akustik, integritet och säkerhet"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.2"
+      ]
+    },
+    "backoffice": {
+      "id": "backoffice",
+      "namn": "Backoffice",
+      "kategori": "Reception",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "reception"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Direkt anslutning till reception",
+        "Ger ostörd arbetsplats och flyktväg vid hotfulla situationer"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 5.2"
+      ]
+    },
+    "mottagningsrum_allman": {
+      "id": "mottagningsrum_allman",
+      "namn": "Mottagningsrum allmän",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 12.0,
+      "area_typical": 14.0,
+      "area_max": 16.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "Grundutrustning: tvättställ, brits, besöksstol, dokumentationsplats",
+        "Flera funktioner kan ske i samma rum med mobil utrustning",
+        "Generellt grundutförande för flexibilitet",
+        "Brits ska vara nåbar från tre sidor (ej huvudände)"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.3",
+        "PTS Typrum"
+      ]
+    },
+    "mottagningsrum_akut": {
+      "id": "mottagningsrum_akut",
+      "namn": "Mottagningsrum akut",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 16.0,
+      "area_typical": 18.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "ambulansentre"
+      ],
+      "adjacency_should": [
+        "multirum"
+      ],
+      "adjacency_avoid": [],
+      "flows": [
+        "patient_oplanerad",
+        "ambulans"
+      ],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": true,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "Placeras i anslutning till ambulansentré",
+        "Beakta olika utrustnings- och angöringsbehov",
+        "Större utrymme för akut omhändertagande"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.1"
+      ]
+    },
+    "mottagningsrum_infektion": {
+      "id": "mottagningsrum_infektion",
+      "namn": "Mottagningsrum infektion",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": null,
+      "area_typical": 14.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": true,
+      "krav_forrum": true,
+      "adjacency_must": [
+        "infektionsentre",
+        "forrum_infektion",
+        "rwc_infektion"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [
+        "patient_infektion"
+      ],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": [
+          "Slussfunktion ventilation kan vara relevant om långt från sjukhus",
+          "Direkt ingång utifrån eller från separat infektionsentré"
+        ]
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "Direkt ingång utifrån",
+        "Förrum mellan rum och korridor",
+        "Egen RWC i direkt anslutning",
+        "Separerat från övriga lokaler"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.1, kap 5.3"
+      ]
+    },
+    "forrum_infektion": {
+      "id": "forrum_infektion",
+      "namn": "Förrum till mottagningsrum infektion",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": null,
+      "area_typical": 4.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "mottagningsrum_infektion"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Avskiljer mottagningsrum infektion från övriga lokaler",
+        "Slussfunktion ventilation kan vara relevant"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "mottagningsrum_operation": {
+      "id": "mottagningsrum_operation",
+      "namn": "Mottagningsrum enklare operationer",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 16.0,
+      "area_typical": 18.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": true,
+        "dagsljus_krav": true,
+        "special_krav": [
+          "Teknisk nivå och hygienisk standard avgörs av vårdcentralens uppdrag"
+        ]
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "Större ytor för operationsutrustning",
+        "Närhet till desinfektionsrum"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3",
+        "PTS Typrum"
+      ]
+    },
+    "mottagningsrum_gyn": {
+      "id": "mottagningsrum_gyn",
+      "namn": "Mottagningsrum gyn/rektoskopi",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 16.0,
+      "area_typical": 18.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "rwc_patient"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "RWC i anslutning"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3",
+        "PTS Typrum"
+      ]
+    },
+    "mottagningsrum_ogon_oron": {
+      "id": "mottagningsrum_ogon_oron",
+      "namn": "Mottagningsrum ögon/öron",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 12.0,
+      "area_typical": 16.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": true,
+      "rekommendationer": [],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "mottagningsrum_triage": {
+      "id": "mottagningsrum_triage",
+      "namn": "Mottagningsrum triage",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 12.0,
+      "area_typical": 16.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": true,
+      "rekommendationer": [],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "mottagningsrum_bvc": {
+      "id": "mottagningsrum_bvc",
+      "namn": "Mottagningsrum BVC",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 12.0,
+      "area_typical": 16.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": true,
+      "rekommendationer": [],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "mottagningsrum_dsk": {
+      "id": "mottagningsrum_dsk",
+      "namn": "Mottagningsrum DSK",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": 12.0,
+      "area_typical": 16.0,
+      "area_max": 20.0,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": true,
+      "rekommendationer": [],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "samtalsrum": {
+      "id": "samtalsrum",
+      "namn": "Samtalsrum",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": null,
+      "area_typical": 12.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "Lugnt placerat",
+        "Kan ha lika grundutförande som mottagningsrum allmän för flexibilitet"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "multirum": {
+      "id": "multirum",
+      "namn": "Multirum / Behandlingsrum",
+      "kategori": "Vårdutrymmen (patientmöten)",
+      "area_min": null,
+      "area_typical": 20.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "desinfektionsrum",
+        "forrad_utrustning"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "Större rum för speciella undersökningar och behandlingar",
+        "Utrustning rullas in från närliggande förråd",
+        "Flexibelt användande ökar nyttjandegrad"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 5.3"
+      ]
+    },
+    "lab_analysrum": {
+      "id": "lab_analysrum",
+      "namn": "Lab (analysrum)",
+      "kategori": "Lab och provtagning",
+      "area_min": null,
+      "area_typical": 15.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "vantrum_lab",
+        "provtagningsrum"
+      ],
+      "adjacency_should": [
+        "huvudentre"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN75",
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 2.0,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": [
+          "Undvik söderläge för jämn rumstemperatur"
+        ]
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Placeras nära väntrum",
+        "Plats för prover för transport (in/ut utan att gå genom labbet)",
+        "Närhet till entré underlättar för provtagande patienter"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "provtagningsrum": {
+      "id": "provtagningsrum",
+      "namn": "Provtagningsrum",
+      "kategori": "Lab och provtagning",
+      "area_min": null,
+      "area_typical": 8.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "lab_analysrum"
+      ],
+      "adjacency_should": [
+        "vantrum_lab"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN75",
+        "kallvatten": true,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Separat rum i direkt anslutning till lab",
+        "Fördel med direkt ingång från väntplats för patient",
+        "Ingång för personal från lab-sidan"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "provtagningsrum_ekg": {
+      "id": "provtagningsrum_ekg",
+      "namn": "Provtagningsrum EKG",
+      "kategori": "Lab och provtagning",
+      "area_min": null,
+      "area_typical": 12.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "lab_analysrum"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": true,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Separat rum i anslutning till lab",
+        "Plats för brits",
+        "Kan användas som större provtagningsrum vid behov"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "vantrum_lab": {
+      "id": "vantrum_lab",
+      "namn": "Väntrum Lab",
+      "kategori": "Lab och provtagning",
+      "area_min": null,
+      "area_typical": 8.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "lab_analysrum"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Med fördel skilt från drop-in-flöde",
+        "Avstånd till medpatienter enligt vårdhygienrekommendationer"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "desinfektionsrum": {
+      "id": "desinfektionsrum",
+      "namn": "Desinfektionsrum",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": 8.0,
+      "area_typical": 12.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "mottagningsrum_allman",
+        "multirum"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": 1.0,
+        "forcering_luftflode": 4.0,
+        "elkraft_fast_anslutning": true,
+        "dagsljus_krav": false,
+        "special_krav": [
+          "Spoldesinfektor ska vara vägghängd",
+          "Minst 200mm avstånd till fast vägg/skåp",
+          "Minst 50mm vid öppna bänkar",
+          "Rummet planeras för oren och ren sida",
+          "Avsättning spoldesinfektor ska sticka ut minst 70mm från vägg"
+        ]
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Placeras utan fönster om möjligt",
+        "Central placering för att minimera avstånd",
+        "Utrustning ska kunna bytas ut utan stora förändringar",
+        "Vid renovering får avsättningar i golv göras"
+      ],
+      "kallor": [
+        "Tekniskt typrum - Desinfektionsrum",
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "lakemedelsforrad": {
+      "id": "lakemedelsforrad",
+      "namn": "Läkemedelsförråd",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Placeras utan fönster om möjligt"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "forrad_vard": {
+      "id": "forrad_vard",
+      "namn": "Förråd förbrukningsmaterial",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 8.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "multirum"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "För förbrukningsmaterial och utrustning"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "forrad_sterilt": {
+      "id": "forrad_sterilt",
+      "namn": "Förvaring sterilt och höggradigt rent gods",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 4.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Sluten förvaring i skåp eller sluten vagn",
+        "Sterilt och höggradigt rent gods kan förvaras på samma ställe, men åtskilt"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "narforrad": {
+      "id": "narforrad",
+      "namn": "Närförråd",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 3.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "mottagningsrum_allman"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Vid behov för att minska avstånd till material",
+        "Sluten förvaring i rum, skåpnisch i korridor eller sluten vagn"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "wc_patient": {
+      "id": "wc_patient",
+      "namn": "WC patient väntrum",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 4.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "vantrum"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "rwc_patient": {
+      "id": "rwc_patient",
+      "namn": "RWC patient väntrum",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 1,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "vantrum"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Dörr riktas mot neutralt utrymme vid hjälpsituation"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "rwc_infektion": {
+      "id": "rwc_infektion",
+      "namn": "RWC infektion",
+      "kategori": "Stödfunktioner - vård",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 2,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "mottagningsrum_infektion"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": [
+          "Spoldesinfektor kan installeras för att undvika flöde av infekterat gods"
+        ]
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "I direkt anslutning till mottagningsrum infektion"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.3"
+      ]
+    },
+    "omkladning_personal": {
+      "id": "omkladning_personal",
+      "namn": "Omklädningsrum personal",
+      "kategori": "Stödfunktioner - personal",
+      "area_min": null,
+      "area_typical": 15.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "personalentre"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": true,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Kan delas mellan verksamheter"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "wc_personal": {
+      "id": "wc_personal",
+      "namn": "WC personal",
+      "kategori": "Stödfunktioner - personal",
+      "area_min": null,
+      "area_typical": 4.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "rwcd_personal": {
+      "id": "rwcd_personal",
+      "namn": "RWC/D personal",
+      "kategori": "Stödfunktioner - personal",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": "DN110",
+        "kallvatten": true,
+        "varmvatten": true,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Ska kunna nås neutralt"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "avemballering": {
+      "id": "avemballering",
+      "namn": "Avemballering",
+      "kategori": "Stödfunktioner - personal",
+      "area_min": null,
+      "area_typical": 8.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [
+        "godsentre"
+      ],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [
+        "gods"
+      ],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Avskilt från vårdverksamhet",
+        "Direkt anslutning till personal/godsentré",
+        "Beakta behov av plats för vagnar"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "miljoruml": {
+      "id": "miljorum",
+      "namn": "Miljörum",
+      "kategori": "Stödfunktioner - personal",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "godsentre"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Åtkomst in- och utifrån rekommenderas",
+        "För uppsamling och hämtning"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "stadcentral": {
+      "id": "stadcentral",
+      "namn": "Städcentral",
+      "kategori": "Stödfunktioner - personal",
+      "area_min": null,
+      "area_typical": 8.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": true,
+        "spillvatten_dimension": null,
+        "kallvatten": true,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": true,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "Kan delas mellan flera enheter"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "admin_arbetsrum_1_3_pers": {
+      "id": "admin_arbetsrum_1_3_pers",
+      "namn": "Administrativt arbetsrum 1-3 personer",
+      "kategori": "Administration",
+      "area_min": null,
+      "area_typical": 12.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": true,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": true,
+      "rekommendationer": [
+        "För stadigvarande arbetsplatser under längre tid under dagen",
+        "Behöver dagsljus och placering mot fasad",
+        "Skyddas från störningar i form av ljud och spring"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.4"
+      ]
+    },
+    "admin_fokusrum": {
+      "id": "admin_fokusrum",
+      "namn": "Rum för ostört arbete/telefonsamtal",
+      "kategori": "Administration",
+      "area_min": null,
+      "area_typical": 6.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "admin_arbetsrum_1_3_pers"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": false,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "För fokuserat arbete, diktering, telefonsamtal, videosamtal",
+        "Kompletterar större administrativa rum",
+        "Skyddas från störningar"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 5.4"
+      ]
+    },
+    "grupprum": {
+      "id": "grupprum",
+      "namn": "Grupprum",
+      "kategori": "Konferens och grupprum",
+      "area_min": null,
+      "area_typical": 15.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": true,
+      "kan_samnyttjas": true,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "För möten mellan två och upp till ca 10 personer",
+        "Storleken ska säkerställa att teammöten kan ske utan trängsel",
+        "Kan även användas för ostört arbete"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3"
+      ]
+    },
+    "konferensrum": {
+      "id": "konferensrum",
+      "namn": "Konferensrum",
+      "kategori": "Konferens och grupprum",
+      "area_min": null,
+      "area_typical": 25.0,
+      "area_max": null,
+      "area_kommentar": null,
+      "zon": 3,
+      "krav_direkt_entré_utifrån": false,
+      "krav_forrum": false,
+      "adjacency_must": [],
+      "adjacency_should": [
+        "huvudentre"
+      ],
+      "adjacency_avoid": [],
+      "flows": [],
+      "tekniska_krav": {
+        "spillvatten": false,
+        "spillvatten_dimension": null,
+        "kallvatten": false,
+        "varmvatten": false,
+        "min_luftflode": null,
+        "forcering_luftflode": null,
+        "elkraft_fast_anslutning": false,
+        "dagsljus_krav": false,
+        "special_krav": []
+      },
+      "kan_delas": true,
+      "kan_samnyttjas": false,
+      "krav_fonsterlage": false,
+      "rekommendationer": [
+        "För arbetsplatsträffar och möten med besökare",
+        "Placering nära entré förenklar för externa besökare",
+        "Kan delas med andra verksamheter"
+      ],
+      "kallor": [
+        "PTS Konceptprogram kap 3.3, kap 5.5"
+      ]
+    }
+  },
+  "design_guidelines": [
+    "Zonindelning: Zon 1 (Publik), Zon 2 (Direkt patientarbete), Zon 3 (Personal)",
+    "Zonerna skiljs åt med dörrar och passagesystem",
+    "Separation av patient- och personalflöden för säkerhet och hygien",
+    "Separera planerade och oplanerade patientflöden",
+    "Infektionsflöde helt separerat med egen entré",
+    "Ambulansflöde direkt till akutrum",
+    "Godsflöde avskilt från vårdverksamhet",
+    "Generella rum med standardmått ökar flexibilitet",
+    "Mottagningsrum kan användas för flera funktioner",
+    "Utrustning på vagnar istället för fast installation där möjligt",
+    "Närförråd möjliggör flexibel användning av rum",
+    "Endast dokumentation i direkt samband med patientbesök i mottagningsrum",
+    "Övrigt administrativt arbete i separata lokaler (BOV-krav)",
+    "Minsta avstånd mellan patienter i väntrum enligt vårdhygienrekommendationer",
+    "Spoldesinfektorer ska vara vägghängda för städning",
+    "Närhet mellan kollegor och funktioner som används ofta",
+    "Korta avstånd mellan triagering, mottagningsrum och stödfunktioner",
+    "Administrativa lokaler behöver både samarbetsytor och ostörda rum",
+    "Stadigvarande arbetsplatser kräver dagsljus och fasadplacering",
+    "Välkomnande, lugn och tydlig entré",
+    "God orientering och vägledning",
+    "Olika typer av väntplatser (ensam, familj, barn)",
+    "Möjlighet att separera infektionskänsliga patienter",
+    "Centralt placerade stödfunktioner minimerar gångavstånd",
+    "Lab och provtagning nära entré",
+    "Reception med god uppsikt och närhet till backoffice",
+    "Samnyttjande av funktioner ökar nyttjandegrad",
+    "Planera för att kunna byta utrustning utan stora ombyggnader",
+    "Förstärkningar bakom maskiner för framtida utbyte",
+    "Möjlighet att sektionera delar av vårdcentralen",
+    "Generella mått möjliggör förändrad användning över tid",
+    "Rum för digitala vårdmöten och tvärprofessionellt samarbete",
+    "Möjlighet för videosamtal och konsultation med specialister",
+    "Flexibla arbetsplatser med dockningsstationer"
+  ]
+}
